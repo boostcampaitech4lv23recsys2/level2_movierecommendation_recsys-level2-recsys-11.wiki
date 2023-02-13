@@ -22,7 +22,7 @@
 - WandB / WandB Sweep (model monitoring, tuning)
 
 # 2. 프로젝트 기획 및 평가
-![Untitled]<https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6d4a0d03-f472-4b44-aedb-4b4e9cbff8b9/%EA%B7%B8%EB%A6%BC1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T052104Z&X-Amz-Expires=86400&X-Amz-Signature=1b404c2ff937c54809762cd130e5bc5c5c949d8dfd464eb3963c365b57d521fd&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EA%25B7%25B8%25EB%25A6%25BC1.jpg%22&x-id=GetObject>
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6d4a0d03-f472-4b44-aedb-4b4e9cbff8b9/%EA%B7%B8%EB%A6%BC1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T052104Z&X-Amz-Expires=86400&X-Amz-Signature=1b404c2ff937c54809762cd130e5bc5c5c949d8dfd464eb3963c365b57d521fd&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EA%25B7%25B8%25EB%25A6%25BC1.jpg%22&x-id=GetObject)
 
 ## 2-1. 프로젝트 기획
 
