@@ -44,6 +44,7 @@
     - 전체 아이템에서 가장 소비가 많았던 아이템들을 모든 유저에 일괄 적용.
     - 베이스라인 : 0.0324
     - 중복 제외 : 0.0673
+
 - Collaborative Filtering
     - user, item 인터렉션 데이터만을 이용해 유저, 아이템 혹은 양쪽 모두의 잠재벡터를 구하고,
         1. 잠재벡터 끼리의 이웃을 구하는 방법
@@ -115,3 +116,4 @@
             non-sequential 모델과 앙상블 시 높은 성능을 낼 수 있음을 대회 이후 확인하였다.
 
 ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/013b251f-5620-4046-8a38-2c3cbc35667a/KakaoTalk_20230109_115701159.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T052216Z&X-Amz-Expires=86400&X-Amz-Signature=fd42e810139310d2b47e5003c44f657c7e83b60fc136c4e27630f8ab5a32aad4&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22KakaoTalk_20230109_115701159.png%22&x-id=GetObject)
+각 모델별 점수 표
