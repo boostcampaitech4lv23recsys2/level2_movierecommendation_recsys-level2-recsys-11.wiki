@@ -1,21 +1,4 @@
-# 프로젝트 기획 및 평가
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6d4a0d03-f472-4b44-aedb-4b4e9cbff8b9/%EA%B7%B8%EB%A6%BC1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T052104Z&X-Amz-Expires=86400&X-Amz-Signature=1b404c2ff937c54809762cd130e5bc5c5c949d8dfd464eb3963c365b57d521fd&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EA%25B7%25B8%25EB%25A6%25BC1.jpg%22&x-id=GetObject)
-
-## 1. 프로젝트 기획
-
-- 지금까지 학습한 추천시스템의 전반적인 모델들을 구현, 사용
-    - General Model
-        - Memory based KNN, Matrix Factorization, Nueral Collaborative Filtering
-        - EASE, Multi Variate Auto Encoder
-        - UltraGCN
-    - Context-Aware Model
-        - DeepFM
-    - Sequencial Model
-        - S3rec
-- 베이스라인 분석, eda 진행, 대회 Validation Set 과 비슷한 Set 구성
-- 하드보팅 등 다양한 앙상블 기법 시도
-
-## 2. 프로젝트 수행 및 성능 평가
+# 프로젝트 수행 및 성능 평가
 
 - Popularity
     - 전체 아이템에서 가장 소비가 많았던 아이템들을 모든 유저에 일괄 적용.
@@ -39,6 +22,7 @@
     - Matrix Factorization: lb 0.1412
         - 음이아닌 정수 행렬 분해를 통해 유저, 아이템 잠재벡터를 구한다.
         - 유저-아이템 CF 계열 중 준수한 성능을 보였다.
+
     - BPR - MF : lb 0.1207
         - Matrix Factorization 에서 손실 함수를 Bayesian Personalized Ranking 을 이용한다.
         - 각종 논문 등에서 기본 MF 보다 좋은 성능을 내는 것으로 알려져 있지만
@@ -51,13 +35,16 @@
         - 디코딩 과정에서 펼쳐지는 레이팅 매트릭스를 통해 예측한다.
         - 기존 MF 모델 들에 비해 robust 한 성능을 내는 것으로 알려져 있다.
         - 여러 SoTA 모델의 기반이 되고 있다.
+
     - EASE : lb 0.1594
         - 오토인코더 과정을 수식으로 간략화하여 모델보다 알고리즘 처럼 동작한다.
         - SoTA 로 랭크되어 있고 빠르고 정확한 결과를 내었다.
+
     - MultiVAE : lb 0.1348
         - 생성모델의 일환으로 가우시안 평균, 표준편차를 파라미터로 학습해 디코딩 과정에 추가한다.
         - 로스 계산시에는 softmax 연산을 통해 multinomial 분포의 모수를 추정하여 전달하는 원리를 사용한다.
         - 기본적인 Autorec 보다 우수한 성능을 낸다.
+
 - FM
     - DeepFM 0.1135
         - 유저, 아이템의 부가 정보들을 추가로 학습할 수 있는 Factorization Machine 모델에서
@@ -76,6 +63,7 @@
     - LightGCN : 0.1349
         - 유저와 아이템을 이분 그래프로 표현하여 연결 관계를 학습하는 모델이다. NGCF보다 파라미터를 간소화하여 보다 빠르게 학습이 가능하다.
         - 그러나 실질적으로는 한번 학습을 하는데 11시간이 걸리는 등 지나치게 시간이 많이 소모되어 다양한 튜닝을 진행하지 않았다.
+
     - UltraGCN
 
 - Sequential
